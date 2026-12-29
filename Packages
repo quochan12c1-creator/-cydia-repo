@@ -1,0 +1,14 @@
+Package: com.quochan.fakepoweroff
+Name: FakePowerOff
+Version: 0.0.1-1
+Architecture: iphoneos-arm
+Maintainer: QuocHan
+Author: QuocHan
+Section: Tweaks
+Description: Tat nguon gia cho iOS 6 Tethered Boot
+Filename: ./com.quochan.fakepoweroff_0.0.1-1+debug_iphoneos-arm.deb
+Size: 4190
+MD5sum: 648468ed59ff9d8b47143c5052ec9230
+SHA1: 509e3712bfd4ca72b2f7b5160eeff6358eb28c95
+SHA256: f34dff386c61e87b196c75ca0795746695d8ec18976aa4d3aecbba6f80a0893a
+
