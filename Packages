@@ -1,14 +1,14 @@
 Package: com.quochan.fakepoweroff
 Name: FakePowerOff
-Version: 0.0.3-1
+Version: 0.0.6-1
 Architecture: iphoneos-arm
 Maintainer: QuocHan
 Author: QuocHan
 Section: Tweaks
-Description: Tat nguon gia an toan cho iOS 6 (Bam 3 lan nut Nguon/Home de bat lai Wi-Fi)
-Filename: ./com.quochan.fakepoweroff_0.0.3-1+debug_iphoneos-arm.deb
-Size: 3994
-MD5sum: 075386e1094bc8fce410d998dcbef61e
-SHA1: 53cee3284c55800387ab917eec77ad8428208c96
-SHA256: 8bda5a85e18a6070e24020b186781c2bd473ba0524e547b1d9188b9062b175d4
+Description: Tat nguon gia chuan iOS 6 (Bam 2 lan nut Nguon/Home de bat lai & Tu dong ngu sau khi pin <= 10%)
+Filename: ./com.quochan.fakepoweroff_0.0.6-1+debug_iphoneos-arm.deb
+Size: 5422
+MD5sum: b1078c0e3d9839ae7f262a2976443e7f
+SHA1: 7426fc118d046c7ba8997a688c688e8df697c502
+SHA256: 6b0c7686a1fe0a6d803c531039b1162f9d882f1e6ae157546f75ad6ce5252c6c
 
